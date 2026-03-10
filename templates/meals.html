@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Meal Plan</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>Your 31 Day Meal Plan</h1>
+
+<div class="mealbox">
+
+<h2>Breakfast</h2>
+
+{% for item in meals.breakfast %}
+
+<p><b>Day {{loop.index}}</b></p>
+<p>{{item.Recipe_Name}}</p>
+<p>{{item.Ingredients}}</p>
+
+<hr>
+
+{% endfor %}
+
+</div>
+
+
+<div class="mealbox">
+
+<h2>Lunch</h2>
+
+{% for item in meals.lunch %}
+
+<p><b>Day {{loop.index}}</b></p>
+<p>{{item.Recipe_Name}}, {{item.Dish2}}, {{item.Dish3}}</p>
+
+<hr>
+
+{% endfor %}
+
+</div>
+
+
+<div class="mealbox">
+
+<h2>Dinner</h2>
+
+{% for item in meals.dinner %}
+
+<p><b>Day {{loop.index}}</b></p>
+<p>{{item.Recipe_Name}}, {{item.Dish2}}, {{item.Dish3}}</p>
+
+<hr>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

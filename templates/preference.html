@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Food Preference</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Select Food Preference</h2>
+
+<form method="POST">
+
+<select name="food">
+
+<option value="veg">Veg</option>
+<option value="nonveg">Non Veg</option>
+<option value="both">Both</option>
+
+</select>
+
+<button type="submit">Generate Meal Plan</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
